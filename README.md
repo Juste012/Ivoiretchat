@@ -133,6 +133,15 @@ sudo certbot --nginx -d ton-domaine.ci
 ```bash
 npm run typecheck
 ```
+
+## Tests
+
+Tests du protocole WebSocket (appariement, ambiances, limites anti-abus), via `node:test` sans dépendance supplémentaire :
+
+```bash
+npm test
+```
+
 ## Licence
 
 [MIT](LICENSE)
