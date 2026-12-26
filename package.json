@@ -11,6 +11,7 @@
     "dev": "concurrently -n serveur,client -c green,yellow \"tsx watch server/server.ts\" \"vite\"",
     "build": "vite build",
     "start": "tsx server/server.ts",
+    "test": "node --import tsx --test server/protocol.test.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json --noEmit"
   },
   "dependencies": {
