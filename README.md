@@ -6,6 +6,14 @@ Discussions anonymes 1-à-1 pour les Ivoiriens. Zéro compte, zéro pseudo, zér
 
 Hébergée sur le plan gratuit de Render : le premier chargement peut prendre quelques secondes après une période d’inactivité.
 
+## Captures
+
+![Accueil d’Ivoiretchat](docs/screenshots/accueil.png)
+
+![Discussion anonyme sur Ivoiretchat](docs/screenshots/discussion.png)
+
+<img src="docs/screenshots/mobile.png" alt="Ivoiretchat sur mobile" width="320">
+
 **Stack :** React + Vite + TypeScript + Tailwind CSS (client) · Node.js + `ws` WebSocket + TypeScript (serveur).
 
 ## Arborescence
