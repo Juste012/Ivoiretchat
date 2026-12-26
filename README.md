@@ -2,6 +2,10 @@
 
 Discussions anonymes 1-à-1 pour les Ivoiriens. Zéro compte, zéro pseudo, zéro historique.
 
+**Démo en ligne :** https://ivoiretchat.onrender.com
+
+Hébergée sur le plan gratuit de Render : le premier chargement peut prendre quelques secondes après une période d’inactivité.
+
 **Stack :** React + Vite + TypeScript + Tailwind CSS (client) · Node.js + `ws` WebSocket + TypeScript (serveur).
 
 ## Arborescence
@@ -25,7 +29,7 @@ ivoiretchat/
 Node.js 20 ou plus est requis.
 
 ```bash
-cd ivoiretchat
+cd Ivoiretchat
 npm install
 npm run dev
 ```
