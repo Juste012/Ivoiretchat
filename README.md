@@ -133,3 +133,6 @@ sudo certbot --nginx -d ton-domaine.ci
 ```bash
 npm run typecheck
 ```
+## Licence
+
+[MIT](LICENSE)
