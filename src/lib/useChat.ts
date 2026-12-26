@@ -53,6 +53,7 @@ export function useChat() {
           setPartnerTyping(msg.value);
           break;
         case 'partner_left':
+          setMessages([]);
           setPartnerTyping(false);
           setEndReason('partner_left');
           setStatus('ended');
