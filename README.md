@@ -52,7 +52,7 @@ Il faut un hébergeur qui garde un processus Node actif et accepte les WebSocket
 
 ```bash
 git init && git add . && git commit -m "Ivoiretchat"
-git remote add origin https://github.com/TON_COMPTE/ivoiretchat.git
+git remote add origin https://github.com/Juste012/Ivoiretchat.git
 git push -u origin main
 ```
 
@@ -76,7 +76,7 @@ sudo apt update && sudo apt install -y nginx certbot python3-certbot-nginx
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt install -y nodejs
 sudo npm i -g pm2
 
-git clone https://github.com/TON_COMPTE/ivoiretchat.git && cd ivoiretchat
+git clone https://github.com/Juste012/Ivoiretchat.git && cd Ivoiretchat
 npm install && npm run build
 pm2 start npm --name ivoiretchat -- start
 pm2 save && pm2 startup
